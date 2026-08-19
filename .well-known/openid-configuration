@@ -1,0 +1,4 @@
+{
+  "issuer": "https://fidm.gigya.com/jwt/3_k3eVebKu3coDuVwe5f84M3dQU2M8J8vn65jaaz0PHV4QR6EiPo8YOAVHO8m3xadA/",
+  "jwks_uri": "https://accounts.us1.gigya.com/accounts.getJWTPublicKey?apiKey=3_k3eVebKu3coDuVwe5f84M3dQU2M8J8vn65jaaz0PHV4QR6EiPo8YOAVHO8m3xadA&V2=true"
+}
